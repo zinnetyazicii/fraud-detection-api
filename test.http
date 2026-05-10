@@ -1,0 +1,8 @@
+POST http://127.0.0.1:5151/kontrol-et
+Content-Type: application/json
+
+{
+    "tutar": 12000,
+    "islemSaati": 14,
+    "konum": "İstanbul"
+}
